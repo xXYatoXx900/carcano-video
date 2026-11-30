@@ -1,0 +1,168 @@
+{
+ "fps": 30,
+ "duration": 50.0,
+ "ev": {
+  "t1": {
+   "kind": "type",
+   "t": 0.9,
+   "text": "كاركانو",
+   "cps": 16,
+   "ding": true
+  },
+  "t2": {
+   "kind": "type",
+   "t": 5.9,
+   "text": "تِرني",
+   "cps": 16,
+   "ding": true
+  },
+  "t3": {
+   "kind": "type",
+   "t": 10.7,
+   "text": "الحربين العالميتين",
+   "cps": 16,
+   "ding": true
+  },
+  "r4": {
+   "kind": "roll",
+   "t": 3.9,
+   "t2": 4.7,
+   "from": 1900,
+   "to": 1891
+  },
+  "t5": {
+   "kind": "type",
+   "t": 12.9,
+   "text": "تونس 1943",
+   "cps": 16,
+   "ding": true
+  },
+  "t6": {
+   "kind": "type",
+   "t": 20.1,
+   "text": "رأس بون",
+   "cps": 16,
+   "ding": true
+  },
+  "t7": {
+   "kind": "type",
+   "t": 23.3,
+   "text": "عشرات الآلاف",
+   "cps": 16,
+   "ding": true
+  },
+  "t8": {
+   "kind": "type",
+   "t": 26.0,
+   "text": "ما كمّلتش",
+   "cps": 16,
+   "ding": true
+  },
+  "r9": {
+   "kind": "roll",
+   "t": 28.9,
+   "t2": 29.7,
+   "from": 1900,
+   "to": 1963
+  },
+  "t10": {
+   "kind": "type",
+   "t": 33.6,
+   "text": "أوسوولد",
+   "cps": 16,
+   "ding": true
+  },
+  "t11": {
+   "kind": "type",
+   "t": 38.0,
+   "text": "كينيدي",
+   "cps": 16,
+   "ding": true
+  },
+  "t12": {
+   "kind": "type",
+   "t": 45.0,
+   "text": "غيّرت التاريخ",
+   "cps": 16,
+   "ding": true
+  }
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "projector",
+   "gain": -30,
+   "loop": true
+  },
+  {
+   "t": 0.3,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 3.9,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 5.3,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 10.1,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 12.3,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 19.5,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 22.7,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 25.4,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 28.9,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 33.0,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 37.4,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 44.4,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 3.9,
+   "name": "boom",
+   "gain": -19
+  },
+  {
+   "t": 28.9,
+   "name": "boom",
+   "gain": -19
+  }
+ ]
+}
